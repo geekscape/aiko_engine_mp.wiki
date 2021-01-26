@@ -1,4 +1,4 @@
-Planned release: v06
+**Planned release: v06**
 
 * Clean-up the _master_ branch by moving each application into a separate branch
 * Update the LCA2021 schedule application to make the SwagBadge relevant going forward 🙂
