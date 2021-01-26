@@ -1,6 +1,6 @@
-Welcome to the Aiko Engine MP (microPython) Wiki
+# Welcome to the Aiko Engine MP (microPython) Wiki
 
-Current release: v05, next release v06
+**Current release: ``v05``, next release ``v06``**
 
 * [[Release plan]] and [[Release history]]
 * [[Concepts glossary]]
