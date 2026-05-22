@@ -6,5 +6,8 @@
 * [[Concepts glossary]]
 * [[Design principles]]
 
-Projects
+## Projects
 * [SwagBadge @ LCA2021 documentation](http://www.openhardwareconf.org/wiki/Swagbadge2021)
+
+## Resources
+* [[Resources: FreeNove Super Starter Kit for ESP32]]
