@@ -5,11 +5,11 @@
 ## General notes
 
 * [Freenove Super Starter Kit for ESP32 CAM Camera](https://store.freenove.com/products/fnk0046) ... Features, description and parts picture
-* [FNK0046: Freenove Super Starter Kit for ESP32 Documents](https://docs.freenove.com/projects/fnk0046/en/latest) ... Documentation for C and Python development
+* [FNK0046: Freenove Super Starter Kit for ESP32 Documents](https://docs.freenove.com/projects/fnk0046/en/latest) ... Documentation and examples for C and Python development
 
 **Some things to consider whilst preparing for Sunday 🤔 💭**
 
-One of the strengths of the [ESP32 micro-controller](https://en.wikipedia.org/wiki/ESP32) (in addition to the very low cost) is that it includes [Wi-Fi](https://en.wikipedia.org/wiki/Wi-Fi) and [Bluetooth](https://en.wikipedia.org/wiki/Bluetooth) for networking applications.  Also, the ESP32 development board in the hardware kit incorporates a [camera](https://randomnerdtutorials.com/esp32-cam-ov2640-camera-settings) ... and it is reasonably straight forward for the [ESP32 to act as a simple web server for the camera](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/30_Camera_Web_Server.html) !
+One of the strengths of the [ESP32 micro-controller](https://en.wikipedia.org/wiki/ESP32) (in addition to the very low cost) is that it includes [Wi-Fi](https://en.wikipedia.org/wiki/Wi-Fi) and [Bluetooth](https://en.wikipedia.org/wiki/Bluetooth) for networking applications.  Also, the ESP32 development board in the hardware kit incorporates a [camera](https://randomnerdtutorials.com/esp32-cam-ov2640-camera-settings) ... and it is reasonably straight forward for the [ESP32 to act as a simple web server publishing camera images or video](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/30_Camera_Web_Server.html) !
 
 Creating applications that perceive things in the physical world (via the camera and other sensors) and then connecting them to your laptop or mobile phone (via Wi-Fi or Bluetooth) ... is a powerful combination and a lot of fun !  Beyond that, running an A.I/ML model ([YOLO](https://en.wikipedia.org/wiki/You_Only_Look_Once), [LLM](https://en.wikipedia.org/wiki/Large_language_model) or [Agent](https://en.wikipedia.org/wiki/AI_agent)) on your laptop ... processing incoming data takes things to a whole new level.
 
@@ -69,6 +69,7 @@ Fortunately, the FreeNove ESP32 hardware kit provides a convenient [PCB](https:/
     * Between the inputs or outputs of any components
   * Are there any loose connections ... which may lead to inconsistent or flaky operation ... or potentially cause a short circuit 😱
   * Do you have a [current limiting resistor](https://en.wikipedia.org/wiki/Current_limiting) (around 180 Ohms) connected in series for every [LED](https://en.wikipedia.org/wiki/Light-emitting_diode) ?
+  * Micro-controller input / output pins can only sink / source a limited amount of current (ESP32: 28 to 40 milliAmps, aim for < 20 mA), which is not enough to drive a motor or relay ... or power lots of LEDs.  In those cases, a transistor or IC driver must be used to sink / source the required current
 
 * **Things to watch out for ...**
   * If your laptop displays a pop-up window stating "USB accessory using too much power", "Power surge on the USB port" or "USB over-current"
