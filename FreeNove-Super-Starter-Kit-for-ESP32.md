@@ -7,6 +7,14 @@
 * [Freenove Super Starter Kit for ESP32 CAM Camera](https://store.freenove.com/products/fnk0046) ... Features, description and parts picture
 * [FNK0046: Freenove Super Starter Kit for ESP32 Documents](https://docs.freenove.com/projects/fnk0046/en/latest) ... Documentation for C and Python development
 
+**Some things to consider whilst preparing for Sunday 🤔 💭**
+
+One of the strengths of the [ESP32 micro-controller](https://en.wikipedia.org/wiki/ESP32) (in addition to the very low cost) is that it includes [Wi-Fi](https://en.wikipedia.org/wiki/Wi-Fi) and [Bluetooth](https://en.wikipedia.org/wiki/Bluetooth) for networking applications.  Also, the ESP32 development board in the hardware kit incorporates a [camera](https://randomnerdtutorials.com/esp32-cam-ov2640-camera-settings) ... and it is reasonably straight forward for the [ESP32 to act as a simple web server for the camera](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/30_Camera_Web_Server.html) !
+
+Creating applications that perceive things in the physical world (via the camera and other sensors) and then connecting them to your laptop or mobile phone (via Wi-Fi or Bluetooth) ... is a powerful combination and a lot of fun !  Beyond that, running an A.I/ML model ([YOLO](https://en.wikipedia.org/wiki/You_Only_Look_Once), [LLM](https://en.wikipedia.org/wiki/Large_language_model) or [Agent](https://en.wikipedia.org/wiki/AI_agent)) on your laptop ... processing incoming data takes things to a whole new level.
+
+[Closing the loop](https://www.sciencedirect.com/topics/engineering/closed-loop-control) by sending control messages back to the ESP32 micro-controller, thus manipulating things in the physical world is a real game changer ... and a big first step towards [robotics](https://en.wikipedia.org/wiki/Robotics).
+
 ## Software installation
 
 Decide whether you'd prefer to use either the Python or C programming language for coding on your ESP32 micro-controller.<br/>
@@ -17,11 +25,21 @@ If you know C, then go for it !  Otherwise the advantages of using Python are ..
 
 ### microPython preparation
 
-TO BE COMPLETED
+* Read carefully [FNK0046 Python: 0. Chapter Ready (Important)](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/0_Ready_%28Important%29.html)
+* Install the [Thonny IDE for Python / microPython](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/0_Ready_%28Important%29.html#installing-thonny-important) for Linux, macOS and Windows
+* Install the [CH340 serial drivers](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/0_Ready_%28Important%29.html#installing-ch340-important) for Linux, macOS and Windows
+* Review the [FNK0046: FreeNove Python tutorial and projects](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python.html) 👀
+  * Skim the Python tutorial ["Prepare" section](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/Python/Prepare.html)
+  * Consider which projects (hardware peripherals) interest you the most 🤔
 
 ### C preparation
 
-TO BE COMPLETED
+* Read carefully [FNK0046 C: Preface](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html#ch340-importance)
+* Install the [Arduino IDE for C](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html#programming-software) for Linux, macOS and Windows
+* Install the [CH340 serial drivers](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html#ch340-importance) for Linux, macOS and Windows
+* Review the [FNK0046: FreeNove C tutorial and projects](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C.html) 👀
+  * Skim the C tutorial ["Prepare" section](https://docs.freenove.com/projects/fnk0046/en/latest/fnk0046/codes/C/Preface.html)
+  * Consider which projects (hardware peripherals) interest you the most 🤔
 
 ## Optional useful things to bring
 
@@ -42,7 +60,7 @@ Fortunately, the FreeNove ESP32 hardware kit provides a convenient [PCB](https:/
   * **Always power off (unplug from USB cable) your ESP32 / breadboard before changing the hardware and wiring**
   * **Always double-check your hardware and wiring before powering on (plugging in the USB cable) to your ESP32 / breadboard**
 
-* **Things to check ...**
+* **Things to double-check ...**
   * Are components that have [polarity](https://en.wikipedia.org/wiki/Electrical_polarity) connected correctly (in the "right direction") ?
     * In particular, check that the breadboard red power rail is 5 Volts and the black power rail is 0 Volts
     * If using the 9 Volt battery (to power the motor) check the power connections to the L293D IC (especially pins 8 and 16)
@@ -57,4 +75,4 @@ Fortunately, the FreeNove ESP32 hardware kit provides a convenient [PCB](https:/
   * Do you smell burning or see wisps of smoke ?
   * Do the [LEDs](https://en.wikipedia.org/wiki/Light-emitting_diode) (especially the green one) next to the ESP32 camera fail to lit up ?
 
-**If so, immediately unplug the USB cable from the ESP32 ... and ask for assistance**
+**If so, immediately unplug the USB cable from your laptop ... and ask for assistance** 🏃‍♀️‍➡️🏃‍♂️‍➡️
