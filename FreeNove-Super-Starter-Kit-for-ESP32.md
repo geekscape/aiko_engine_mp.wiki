@@ -77,3 +77,9 @@ Fortunately, the FreeNove ESP32 hardware kit provides a convenient [PCB](https:/
   * Do the [LEDs](https://en.wikipedia.org/wiki/Light-emitting_diode) (especially the green one) next to the ESP32 camera fail to lit up ?
 
 **If so, immediately unplug the USB cable from your laptop ... and ask for assistance** 🏃‍♀️‍➡️🏃‍♂️‍➡️
+
+# Melbourne based A.I / hardware communities and meet-ups
+
+List of communities that meet regularly ... to support technologies and ecosystems that relate to hardware and software development ...
+
+* [Communities based in Melbourne](https://docs.google.com/presentation/d/1gyxtff2m_TADoC6_KICiyB3_EQiDfnhxc3NTDCVO20E)
