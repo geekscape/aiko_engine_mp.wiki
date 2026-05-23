@@ -69,7 +69,7 @@ Fortunately, the FreeNove ESP32 hardware kit provides a convenient [PCB](https:/
     * Between the inputs or outputs of any components
   * Are there any loose connections ... which may lead to inconsistent or flaky operation ... or potentially cause a short circuit 😱
   * Do you have a [current limiting resistor](https://en.wikipedia.org/wiki/Current_limiting) (around 180 Ohms) connected in series for every [LED](https://en.wikipedia.org/wiki/Light-emitting_diode) ?
-  * Micro-controller input / output pins can only sink / source a limited amount of current (ESP32: 28 to 40 milliAmps, aim for < 20 mA), which is not enough to drive a motor or relay ... or power lots of LEDs.  In those cases, a transistor or IC driver must be used to sink / source the required current
+  * Micro-controller input / output pins can only [sink / source a limited amount of current](https://startingelectronics.org/current-sinking-current-sourcing) (ESP32: 28 to 40 milliAmps, aim for < 20 mA), which is not enough to drive a motor or relay ... or power lots of LEDs.  In those cases, [a transistor or IC driver must be used to sink / source the required current](https://predictabledesigns.com/how-to-switch-large-loads-with-a-microcontroller-using-transistors)
 
 * **Things to watch out for ...**
   * If your laptop displays a pop-up window stating "USB accessory using too much power", "Power surge on the USB port" or "USB over-current"
